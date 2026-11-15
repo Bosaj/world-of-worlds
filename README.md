@@ -2,7 +2,7 @@
 
 > Life stories of real people, told as cinematic videos and a written anthology — with consent first.
 
-**Status:** pre-alpha scaffold (no code yet). **Feasibility rating:** 7/10 as a creative concept.
+**Status:** active implementation (`v0.1`–`v0.4` core oral-history & archive engine in `src/world_of_worlds` & `web/index.html`). **Feasibility rating:** 7/10 as a creative concept.
 **Idea:** #11 in the owner's ideas backlog. **Author:** Oussama Elhadji (`@Bosaj`) <oussousselhadji@gmail.com>.
 
 ---
@@ -54,8 +54,14 @@ This repo is a **scaffold**: README + standard files, no implementation yet. If 
 ## Getting started
 
 ```bash
-# nothing to run yet — this is a scaffold.
+PYTHONPATH=src python -m unittest discover -s tests -p "test_*.py" -v
 ```
+
+### Implemented Modules (`src/world_of_worlds/core.py` & `web/index.html`)
+- `InterviewKit`, `ConsentRecord`, & `PILOT_STORY_TEMPLATES` — Bilingual (Darija/Arabic/English) interview packs, lossless checklist, and signed archival consent records.
+- `DarijaTachlhitTranscriber` & `TopicChapterSegmenter` — Moroccan Darija & Tachlhit code-switching normalization + 5-minute memory chapter segmentation.
+- `FamilyArchiveVault` & `AnthologySiteBuilder` — Consent-level enforcement (`private`, `family`, `public`), HMAC-signed streaming URLs, and RTL anthology publishing (`web/index.html`).
+- `BiographyBookExporter` — Automated memoir PDF-1.4 compiler with chapter quotes and photo plates.
 
 ## 📄 License
 **Proprietary & Commercial Software License** — All Rights Reserved © 2026 Oussama Elhadji (`@Bosaj`) <[oussousselhadji@gmail.com](mailto:oussousselhadji@gmail.com)>.
