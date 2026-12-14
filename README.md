@@ -53,7 +53,7 @@ This repo is a **scaffold**: README + standard files, no implementation yet. If 
 
 ## Live story kit
 
-**https://world-of-worlds.vercel.app** — a free page that runs on your device (nothing is uploaded):
+**https://world-of-worlds-kappa.vercel.app** — a free page that runs on your device (nothing is uploaded):
 
 - **Interview kit:** pick a theme and a language (Darija, Arabic or English) to get the questions and the recording checklist, ready to print.
 - **Transcript to chapters:** paste lines that start with a time (`02:15 …`), or an SRT / WebVTT file, choose a chapter length, and get chapters with their longest quote. Download as Markdown or JSON.
