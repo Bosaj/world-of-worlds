@@ -1,0 +1,192 @@
+{
+ "input": [
+  [
+   0.0,
+   42.5,
+   "Azul! L'walida kanet katgoul lina hkayat bzaf f tamazirt."
+  ],
+  [
+   42.5,
+   130.0,
+   "Kona kanmchiw l ighrem m3a l'walid, chwiya b chwiya, hamdullah."
+  ],
+  [
+   130.0,
+   260.2,
+   "On partait au souk le jeudi, et argaz dyal derb kan kayjib atay."
+  ],
+  [
+   260.2,
+   410.0,
+   "كانت الوالدة كتقول: الصبر مفتاح الفرج."
+  ],
+  [
+   410.0,
+   655.5,
+   "Wah, l'medrasa kanet b3ida, walakin kanmchiw b rjlina 3 km."
+  ],
+  [
+   655.5,
+   700.0,
+   "iyeh!"
+  ]
+ ],
+ "normalized": [
+  {
+   "start_sec": 0.0,
+   "end_sec": 42.5,
+   "raw_text": "Azul! L'walida kanet katgoul lina hkayat bzaf f tamazirt.",
+   "normalized_text": "Azul! L'walida kanet katgoul lina hkayat بزاف f تامازيرت (البلد)",
+   "detected_registers": [
+    "darija",
+    "french_or_latin",
+    "tachlhit"
+   ]
+  },
+  {
+   "start_sec": 42.5,
+   "end_sec": 130.0,
+   "raw_text": "Kona kanmchiw l ighrem m3a l'walid, chwiya b chwiya, hamdullah.",
+   "normalized_text": "Kona kanmchiw l إغرم (القرية المحصنة) m3a l'walid, شوية b شوية الحمد لله",
+   "detected_registers": [
+    "darija",
+    "french_or_latin",
+    "tachlhit"
+   ]
+  },
+  {
+   "start_sec": 130.0,
+   "end_sec": 260.2,
+   "raw_text": "On partait au souk le jeudi, et argaz dyal derb kan kayjib atay.",
+   "normalized_text": "On partait au souk le jeudi, et أرگاز dyal derb kan kayjib atay.",
+   "detected_registers": [
+    "french_or_latin",
+    "tachlhit"
+   ]
+  },
+  {
+   "start_sec": 260.2,
+   "end_sec": 410.0,
+   "raw_text": "كانت الوالدة كتقول: الصبر مفتاح الفرج.",
+   "normalized_text": "كانت الوالدة كتقول: الصبر مفتاح الفرج.",
+   "detected_registers": [
+    "arabic"
+   ]
+  },
+  {
+   "start_sec": 410.0,
+   "end_sec": 655.5,
+   "raw_text": "Wah, l'medrasa kanet b3ida, walakin kanmchiw b rjlina 3 km.",
+   "normalized_text": "نعم (واه) l'medrasa kanet b3ida, walakin kanmchiw b rjlina 3 km.",
+   "detected_registers": [
+    "darija",
+    "french_or_latin"
+   ]
+  },
+  {
+   "start_sec": 655.5,
+   "end_sec": 700.0,
+   "raw_text": "iyeh!",
+   "normalized_text": "نعم (إيه)",
+   "detected_registers": [
+    "darija"
+   ]
+  }
+ ],
+ "chapters": {
+  "120.0": [
+   {
+    "chapter_index": 1,
+    "title": "Chapter 1: Memory Segment (darija/french_or_latin/tachlhit)",
+    "start_sec": 0.0,
+    "end_sec": 42.5,
+    "excerpt": "Azul! L'walida kanet katgoul lina hkayat بزاف f تامازيرت (البلد)",
+    "highlight_quote": "Azul! L'walida kanet katgoul lina hkayat بزاف f تامازيرت (البلد)"
+   },
+   {
+    "chapter_index": 2,
+    "title": "Chapter 2: Memory Segment (darija/french_or_latin/tachlhit)",
+    "start_sec": 42.5,
+    "end_sec": 130.0,
+    "excerpt": "Kona kanmchiw l إغرم (القرية المحصنة) m3a l'walid, شوية b شوية الحمد لله",
+    "highlight_quote": "Kona kanmchiw l إغرم (القرية المحصنة) m3a l'walid, شوية b شوية الحمد لله"
+   },
+   {
+    "chapter_index": 3,
+    "title": "Chapter 3: Memory Segment (french_or_latin/tachlhit)",
+    "start_sec": 130.0,
+    "end_sec": 260.2,
+    "excerpt": "On partait au souk le jeudi, et أرگاز dyal derb kan kayjib atay.",
+    "highlight_quote": "On partait au souk le jeudi, et أرگاز dyal derb kan kayjib atay."
+   },
+   {
+    "chapter_index": 4,
+    "title": "Chapter 4: Memory Segment (arabic)",
+    "start_sec": 260.2,
+    "end_sec": 410.0,
+    "excerpt": "كانت الوالدة كتقول: الصبر مفتاح الفرج.",
+    "highlight_quote": "كانت الوالدة كتقول: الصبر مفتاح الفرج."
+   },
+   {
+    "chapter_index": 5,
+    "title": "Chapter 5: Memory Segment (darija/french_or_latin)",
+    "start_sec": 410.0,
+    "end_sec": 655.5,
+    "excerpt": "نعم (واه) l'medrasa kanet b3ida, walakin kanmchiw b rjlina 3 km.",
+    "highlight_quote": "نعم (واه) l'medrasa kanet b3ida, walakin kanmchiw b rjlina 3 km."
+   },
+   {
+    "chapter_index": 6,
+    "title": "Chapter 6: Memory Segment (darija)",
+    "start_sec": 655.5,
+    "end_sec": 700.0,
+    "excerpt": "نعم (إيه)",
+    "highlight_quote": "نعم (إيه)"
+   }
+  ],
+  "300.0": [
+   {
+    "chapter_index": 1,
+    "title": "Chapter 1: Memory Segment (darija/french_or_latin/tachlhit)",
+    "start_sec": 0.0,
+    "end_sec": 260.2,
+    "excerpt": "Azul! L'walida kanet katgoul lina hkayat بزاف f تامازيرت (البلد) Kona kanmchiw l إغرم (القرية المحصنة) m3a l'walid, شوية b شوية الحمد لله On partait au souk le",
+    "highlight_quote": "Kona kanmchiw l إغرم (القرية المحصنة) m3a l'walid, شوية b شوية الحمد لله"
+   },
+   {
+    "chapter_index": 2,
+    "title": "Chapter 2: Memory Segment (arabic)",
+    "start_sec": 260.2,
+    "end_sec": 410.0,
+    "excerpt": "كانت الوالدة كتقول: الصبر مفتاح الفرج.",
+    "highlight_quote": "كانت الوالدة كتقول: الصبر مفتاح الفرج."
+   },
+   {
+    "chapter_index": 3,
+    "title": "Chapter 3: Memory Segment (darija/french_or_latin)",
+    "start_sec": 410.0,
+    "end_sec": 700.0,
+    "excerpt": "نعم (واه) l'medrasa kanet b3ida, walakin kanmchiw b rjlina 3 km. نعم (إيه)",
+    "highlight_quote": "نعم (واه) l'medrasa kanet b3ida, walakin kanmchiw b rjlina 3 km."
+   }
+  ],
+  "600.0": [
+   {
+    "chapter_index": 1,
+    "title": "Chapter 1: Memory Segment (darija/french_or_latin/tachlhit)",
+    "start_sec": 0.0,
+    "end_sec": 410.0,
+    "excerpt": "Azul! L'walida kanet katgoul lina hkayat بزاف f تامازيرت (البلد) Kona kanmchiw l إغرم (القرية المحصنة) m3a l'walid, شوية b شوية الحمد لله On partait au souk le",
+    "highlight_quote": "Kona kanmchiw l إغرم (القرية المحصنة) m3a l'walid, شوية b شوية الحمد لله"
+   },
+   {
+    "chapter_index": 2,
+    "title": "Chapter 2: Memory Segment (darija/french_or_latin)",
+    "start_sec": 410.0,
+    "end_sec": 700.0,
+    "excerpt": "نعم (واه) l'medrasa kanet b3ida, walakin kanmchiw b rjlina 3 km. نعم (إيه)",
+    "highlight_quote": "نعم (واه) l'medrasa kanet b3ida, walakin kanmchiw b rjlina 3 km."
+   }
+  ]
+ }
+}

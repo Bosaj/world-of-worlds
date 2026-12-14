@@ -2,24 +2,70 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>عالم العوالم · World of Worlds — بوابة الأرشيف العائلي</title>
-  <style>
-    body { margin: 0; font-family: system-ui, Tahoma, sans-serif; background: #1c1917; color: #f5f5f4; padding: 28px; }
-    .container { max-width: 920px; margin: 0 auto; display: grid; gap: 20px; }
-    .card { background: #292524; border: 1px solid #44403c; border-radius: 12px; padding: 20px; }
-    .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; background: #b45309; color: #fff; }
-    video { width: 100%; border-radius: 8px; background: #000; margin-top: 12px; }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="World of Worlds story kit: interview questions in Darija, Arabic and English, and a transcript-to-chapters tool that runs on your device." />
+  <title>عالم العوالم · عُدّة الحكاية</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script type="module" src="app.js"></script>
 </head>
 <body>
-  <div class="container">
-    <section class="card">
-      <span class="badge">أرشيف عائلي محمي بالموافقة · Consent-Gated Vault</span>
-      <h1>عالم العوالم · World of Worlds</h1>
-      <p>سلسلة وثائقية ومذكرات صوتية تحفظ قصص الأجداد بالدارجة والأمازيغية والعربية.</p>
-      <video id="story-player" controls preload="metadata" aria-label="Family Story Video Player"></video>
+  <header class="wrap">
+    <div class="bar">
+      <span class="badge">World of Worlds</span>
+      <button id="lang-toggle" type="button" class="ghost">English</button>
+    </div>
+    <h1 data-t="title">عالم العوالم · عُدّة الحكاية</h1>
+    <p data-t="tagline"></p>
+  </header>
+  <main class="wrap">
+    <section class="card" aria-labelledby="kit-h">
+      <h2 id="kit-h" data-t="kitHead"></h2>
+      <div class="grid">
+        <label><span data-t="narrator"></span><input id="narrator" type="text" autocomplete="off" /></label>
+        <label><span data-t="theme"></span><select id="theme"></select></label>
+        <label><span data-t="lang"></span>
+          <select id="qlang">
+            <option value="ary" data-t="langAry"></option>
+            <option value="ar" data-t="langAr"></option>
+            <option value="en" data-t="langEn"></option>
+          </select>
+        </label>
+      </div>
+      <div class="print-area">
+        <h3 id="kit-title"></h3>
+        <h4 data-t="questions"></h4>
+        <ol id="questions"></ol>
+        <h4 data-t="checklist"></h4>
+        <ul id="checks" class="checks"></ul>
+      </div>
+      <button id="print" type="button" data-t="print"></button>
     </section>
-  </div>
+
+    <section class="card no-print" aria-labelledby="ch-h">
+      <h2 id="ch-h" data-t="chHead"></h2>
+      <p class="muted" data-t="chHelp"></p>
+      <textarea id="transcript" rows="8" dir="auto" spellcheck="false" aria-labelledby="ch-h"></textarea>
+      <div class="row">
+        <label class="inline"><span data-t="chLen"></span><input id="chlen" type="number" min="0.5" step="0.5" value="5" /></label>
+        <button id="run" type="button" data-t="run"></button>
+        <button id="sample" type="button" class="ghost" data-t="sample"></button>
+        <label class="file"><span data-t="file"></span><input id="file" type="file" accept=".txt,.srt,.vtt,text/plain" /></label>
+      </div>
+      <div id="chapters" aria-live="polite"></div>
+      <div id="downloads" class="row" hidden>
+        <button id="dl-md" type="button" data-t="md"></button>
+        <button id="dl-json" type="button" class="ghost" data-t="json"></button>
+      </div>
+    </section>
+
+    <section class="card no-print" aria-labelledby="c-h">
+      <h2 id="c-h" data-t="consentHead"></h2>
+      <p data-t="consentIntro"></p>
+      <ul id="consent-list" class="consent"></ul>
+      <h4 data-t="pilots"></h4>
+      <ul id="pilot-list"></ul>
+    </section>
+  </main>
+  <footer class="wrap no-print"><p class="muted" data-t="footer"></p></footer>
 </body>
 </html>

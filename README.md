@@ -51,6 +51,24 @@ This repo is a **scaffold**: README + standard files, no implementation yet. If 
 
 **Ground rules:** keep this README in sync with reality as you build; prefer forking/reusing the bases above over greenfield code; write tests for anything correctness-critical; never commit secrets (see `.gitignore`); follow Conventional Commits (see `CONTRIBUTING.md`).
 
+## Live story kit
+
+**https://world-of-worlds.vercel.app** — a free page that runs on your device (nothing is uploaded):
+
+- **Interview kit:** pick a theme and a language (Darija, Arabic or English) to get the questions and the recording checklist, ready to print.
+- **Transcript to chapters:** paste lines that start with a time (`02:15 …`), or an SRT / WebVTT file, choose a chapter length, and get chapters with their longest quote. Download as Markdown or JSON.
+- **Consent levels:** what private, family and public mean. It is not a legal form and collects no signature.
+
+The family vault, signed streaming links and the PDF memoir need a server, so they are not on the page.
+
+The page uses `web/engine.js`, a port of the Python transcriber and chapter segmenter, and `web/data.js`, generated from `core.py`:
+
+```bash
+python scripts/export_web_data.py   # regenerate web/data.js after editing core.py
+python scripts/make_fixtures.py     # regenerate tests/fixtures/chapter_cases.json
+npm test                            # JS engine must match the Python fixtures
+```
+
 ## Getting started
 
 ```bash
