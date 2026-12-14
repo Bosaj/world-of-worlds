@@ -39,7 +39,9 @@ class TestRepositoryIntegrity(unittest.TestCase):
         with open(portal, "r", encoding="utf-8") as f:
             html = f.read()
         self.assertIn('dir="rtl"', html)
-        self.assertIn("story-player", html)
+        # The story kit replaced the placeholder video player (no stream existed).
+        self.assertIn('id="transcript"', html)
+        self.assertIn('src="app.js"', html)
 
 
 class TestOralHistoryPipeline(unittest.TestCase):
