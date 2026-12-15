@@ -4,6 +4,7 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 ### Added
+- Browser tab icon and logo: a globe with a speech bubble (`web/favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, `icon-192/512.png`), a web app manifest, and the logo beside the page title. `tests/web_icons.test.mjs` checks the links and files.
 - The web story kit now has Arabic, French and English: a three-button language switcher, the whole page translated, right-to-left layout for Arabic, and the choice remembered on the device (`?lang=ar|fr|en` still works). Page text lives in `web/i18n.js`.
 - French interview questions (`fr`) for every theme, French pilot titles (`title_fr`), and the recording checklist in Arabic and French (`InterviewKit.CHECKLIST_I18N`). The French and Arabic checklist wording is a plain translation, not a reviewed one.
 - Chapter titles and the Markdown download use the page language; the engine's own titles stay in English to match Python.
