@@ -37,3 +37,8 @@ footer { padding-bottom: 28px; font-size: 0.85rem; }
   header, .no-print, #print, .grid { display: none !important; }
   .card { border: 0; padding: 0; background: #fff; }
 }
+
+/* Logo beside the page title */
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand h1 { margin-top: 0; margin-bottom: 0; }
+.brand .logo { flex: none; border-radius: 10px; }
