@@ -22,6 +22,7 @@ def build() -> str:
     data = {
         "themes": InterviewKit.THEMES,
         "checklist": list(InterviewKit.CHECKLIST),
+        "checklist_i18n": {k: list(v) for k, v in InterviewKit.CHECKLIST_I18N.items()},
         "pilots": list(PILOT_STORY_TEMPLATES),
         "consentLevels": list(CONSENT_LEVELS),
         "darijaNormalization": DarijaTachlhitTranscriber.DARIJA_NORMALIZATION,

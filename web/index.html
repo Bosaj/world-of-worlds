@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="World of Worlds story kit: interview questions in Darija, Arabic and English, and a transcript-to-chapters tool that runs on your device." />
+  <meta name="description" content="World of Worlds story kit: interview questions in Darija, Arabic, French and English, and a transcript-to-chapters tool that runs on your device." />
   <title>عالم العوالم · عُدّة الحكاية</title>
   <link rel="stylesheet" href="styles.css" />
   <script type="module" src="app.js"></script>
@@ -12,7 +12,11 @@
   <header class="wrap">
     <div class="bar">
       <span class="badge">World of Worlds</span>
-      <button id="lang-toggle" type="button" class="ghost">English</button>
+      <div id="lang-group" class="langs" role="group" aria-label="Language · اللغة · Langue">
+        <button type="button" class="ghost" data-lang="ar" lang="ar">العربية</button>
+        <button type="button" class="ghost" data-lang="fr" lang="fr">Français</button>
+        <button type="button" class="ghost" data-lang="en" lang="en">English</button>
+      </div>
     </div>
     <h1 data-t="title">عالم العوالم · عُدّة الحكاية</h1>
     <p data-t="tagline"></p>
@@ -27,6 +31,7 @@
           <select id="qlang">
             <option value="ary" data-t="langAry"></option>
             <option value="ar" data-t="langAr"></option>
+            <option value="fr" data-t="langFr"></option>
             <option value="en" data-t="langEn"></option>
           </select>
         </label>

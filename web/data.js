@@ -5,26 +5,30 @@ export default {
       {
         "ary": "Chnou awwel dikra bqat f balek men sghorek?",
         "ar": "ما أول ذكرى بقيت في بالك من طفولتك؟",
-        "en": "What is your earliest childhood memory?"
+        "en": "What is your earliest childhood memory?",
+        "fr": "Quel est votre plus ancien souvenir d’enfance ?"
       },
       {
         "ary": "Kifach kanet l'medrasa w l'la3b m3a wlad derb?",
         "ar": "كيف كانت المدرسة واللعب في الحي؟",
-        "en": "What were school and street games like?"
+        "en": "What were school and street games like?",
+        "fr": "Comment étaient l’école et les jeux dans le quartier ?"
       }
     ],
     "crafts": [
       {
         "ary": "Mnine t3ellemti had ssen3a w chkon kan m3ellemek?",
         "ar": "ممن تعلمت هذه الحرفة وما أصعب ما فيها؟",
-        "en": "Who taught you this craft, and what took longest to master?"
+        "en": "Who taught you this craft, and what took longest to master?",
+        "fr": "Qui vous a appris ce métier, et qu’est-ce qui a été le plus long à maîtriser ?"
       }
     ],
     "migration": [
       {
         "ary": "Chnou dditi m3ak f chanta melli safarti awwel merra?",
         "ar": "ما الذي حملته معك في أول سفر غربة؟",
-        "en": "What keepsakes did you carry on your first journey away from home?"
+        "en": "What keepsakes did you carry on your first journey away from home?",
+        "fr": "Quels souvenirs avez-vous emportés lors de votre premier départ loin de chez vous ?"
       }
     ]
   },
@@ -34,11 +38,26 @@ export default {
     "Quiet room tone sampled for 10 seconds prior to question 1.",
     "Original master checksum archived alongside family metadata."
   ],
+  "checklist_i18n": {
+    "ar": [
+      "تفعيل تسجيل مزدوج بصيغة WAV بدون ضغط (لا إعادة ترميز تُتلف النسخة الأصلية).",
+      "تسجيل مستوى الموافقة (خاص / العائلة / عام) كتابيًا أو صوتيًا قبل بدء التسجيل.",
+      "تسجيل 10 ثوانٍ من هدوء الغرفة قبل السؤال الأول.",
+      "حفظ البصمة الرقمية للنسخة الأصلية مع بيانات العائلة."
+    ],
+    "fr": [
+      "Double enregistrement WAV sans perte activé (aucun réencodage destructif du master brut).",
+      "Niveau de consentement éclairé (privé / famille / public) enregistré par écrit ou à l’oral avant de tourner.",
+      "Ambiance silencieuse de la pièce enregistrée pendant 10 secondes avant la question 1.",
+      "Empreinte (checksum) du master original archivée avec les informations de la famille."
+    ]
+  },
   "pilots": [
     {
       "pilot_id": "pilot-01-atlas-transhumance",
       "title_ar": "ذاكرة الأطلس والترحال",
       "title_en": "Memory of High Atlas Seasonal Journeys",
+      "title_fr": "Mémoire des transhumances du Haut Atlas",
       "theme": "resilience",
       "default_consent": "family"
     },
@@ -46,6 +65,7 @@ export default {
       "pilot_id": "pilot-02-oujda-craftsmanship",
       "title_ar": "صنعة الأجداد في وجدة",
       "title_en": "Artisanship & Neighborhood Trades in Oujda",
+      "title_fr": "Artisanat et métiers de quartier à Oujda",
       "theme": "crafts",
       "default_consent": "public"
     },
@@ -53,6 +73,7 @@ export default {
       "pilot_id": "pilot-03-family-table-letters",
       "title_ar": "رسائل الغربة ومائدة العائلة",
       "title_en": "Letters Across Borders & Sunday Gatherings",
+      "title_fr": "Lettres d’exil et repas de famille du dimanche",
       "theme": "migration",
       "default_consent": "private"
     }

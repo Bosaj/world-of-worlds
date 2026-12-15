@@ -3,6 +3,11 @@
 All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com/), versioning: [SemVer](https://semver.org/).
 
 ## [Unreleased]
+### Added
+- The web story kit now has Arabic, French and English: a three-button language switcher, the whole page translated, right-to-left layout for Arabic, and the choice remembered on the device (`?lang=ar|fr|en` still works). Page text lives in `web/i18n.js`.
+- French interview questions (`fr`) for every theme, French pilot titles (`title_fr`), and the recording checklist in Arabic and French (`InterviewKit.CHECKLIST_I18N`). The French and Arabic checklist wording is a plain translation, not a reviewed one.
+- Chapter titles and the Markdown download use the page language; the engine's own titles stay in English to match Python.
+- `tests/web_i18n.test.mjs` checks that all three languages have the same text keys and that the saved choice is read back.
 
 ## [0.5.0] - 2026-12-14
 ### Added
