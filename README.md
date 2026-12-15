@@ -55,7 +55,8 @@ This repo is a **scaffold**: README + standard files, no implementation yet. If 
 
 **https://world-of-worlds-kappa.vercel.app** — a free page that runs on your device (nothing is uploaded):
 
-- **Interview kit:** pick a theme and a language (Darija, Arabic or English) to get the questions and the recording checklist, ready to print.
+- **Languages:** the page is in Arabic, French and English, with a switcher at the top; Arabic is right-to-left, and your choice is remembered on your device.
+- **Interview kit:** pick a theme and a language (Darija, Arabic, French or English) to get the questions and the recording checklist, ready to print.
 - **Transcript to chapters:** paste lines that start with a time (`02:15 …`), or an SRT / WebVTT file, choose a chapter length, and get chapters with their longest quote. Download as Markdown or JSON.
 - **Consent levels:** what private, family and public mean. It is not a legal form and collects no signature.
 
